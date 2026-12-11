@@ -1,16 +1,15 @@
 {
-    "date_mise_a_jour": "10/12/2026",
+    "date_mise_a_jour": "11/12/2026",
     "picks": {
         "AAPL": {
             "name": "Apple Inc.",
             "ticker": "AAPL",
-            "score": 30.46,
-            "entry_price": 352.27,
-            "stop_loss": 328.35,
-            "rsi": 49.8,
-            "trend_pct": 14.26,
+            "score": 25.39,
+            "entry_price": 341.43,
+            "stop_loss": 328.51,
+            "rsi": 43.1,
+            "trend_pct": 10.63,
             "history": [
-                343.83,
                 348.91,
                 344.63,
                 338.32,
@@ -39,7 +38,8 @@
                 345.87,
                 349.46,
                 354.05,
-                352.27
+                352.27,
+                341.43
             ]
         }
     }
